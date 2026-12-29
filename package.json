@@ -1,0 +1,12 @@
+{
+  "name": "truc-tieng-trung",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Trúc — Tiếng Trung mỗi ngày: PWA học 300 câu tiếng Trung theo lộ trình 50 ngày (chữ Hán + pinyin + phiên âm bồi), có giọng Gemini và giọng Piper offline miễn phí.",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
